@@ -11,7 +11,7 @@
 Once we have tested our hardware with TTP223 capacitive touch sensor we wanted to explore a system with more touch points. Hence, MPR121 was used as they provide 12 touch points on a since pin in Arduino.
 Testing that with Ardiuno can be done using the example code in MPR library in the Arduino IDE.
 
-### Phase II: Connecting multiple MPR121 touch sensors using i2c protocol
+### Phase III: Connecting multiple MPR121 touch sensors using i2c protocol
 Using i2c communication, we can attach upto 4 MPR sensors with one Arduino chip. This is done using a 12 bit address system which both MPR sensor and Arduinos come programmed with. The underlying architecture is a classic master slave communication. 
 The default address of an MPR sensor is usually **0x5A** (though one must consult the datasheet for that) and can be changed to either **0x5B, 0x5C** or **0x5D** depending on the which pin connects with the **ADD** pin of the sensor.
 
