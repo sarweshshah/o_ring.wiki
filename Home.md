@@ -40,4 +40,7 @@ The [mpr121_i2c.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/m
 ![](https://github.com/sarweshshah/o_ring/blob/master/images/mpr121_i2c%20monitor.png)
 
 ### Phase V: Lighting the Neopixel lights
-Once the 
+Once the touch sensors are connected, the RGB lights can be added to the circuit with PIN 13 as their input. The 48 touchpoints can then be mapped to the 158 (in our case) RGB lights and desired interactions can be coded. The [mpr121_neopixel.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr121_neopixel/mpr121_neopixel.ino) code lights the LEDs, gathers the touch information from the ring and dims the lights of the mapped pixels.
+
+The image below shows the serial output of user interactions:
+![mpr121_neopixel Serial Monitor output](https://github.com/sarweshshah/o_ring/blob/master/images/mpr121_neopixel%20monitor.png)
