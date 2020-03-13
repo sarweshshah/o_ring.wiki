@@ -1,6 +1,4 @@
-![Making](https://github.com/sarweshshah/o_ring/blob/master/images/Making.jpg)
-
- Arduino based code for implementing gesture-based interaction using capacitive touch sensors.
+Arduino based code for implementing gesture-based interaction using capacitive touch sensors.
  O-Ring architecture consists of many phases and components that are described below.
  
  Components used in the system:
