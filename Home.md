@@ -24,7 +24,10 @@ The default address of an MPR sensor is usually **0x5A** (though one must consul
 
 *NOTE*: Before attaching ADD pin to any of the other pins except **GND**, the connection between **ADD** and **GRN** pin has to be broken. 
 
-Refer to the wiring diagram below for circuit connections. The connection for address change has been shorted in the image below, but a 10K3 ohms resistor is advised to make the connection.
+Refer to the wiring diagram below for circuit connections. The connection for address change has been shorted (purple wires) in the image below, but a 10K3 ohms resistor is advised to make the connection.
 
 ![Wire Connections](https://github.com/sarweshshah/o_ring/blob/master/images/Wire%20connections.png)
+
+### Phase IV: Checking the I2C connections
+Once the wiring is complete, the [i2c_scanner.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/i2c_scanner/i2c_scanner.ino) code can be used to check if the data and clock connections are correctly performed. This, however, does not assure the live and ground wire connection. The [mpr121_i2c.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/mpr121_i2c/mpr121_i2c.ino) file shows the ones among 48 sensors that are touched by the user.
 
