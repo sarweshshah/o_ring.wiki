@@ -7,7 +7,7 @@
  2. 1 x Arduino Uno
  3. 4 x 5m single-core wires
 
-![](https://github.com/sarweshshah/o_ring/blob/master/images/Arduino%20Uno.jpg)![](https://github.com/sarweshshah/o_ring/blob/master/images/MPR121.JPG)
+![](https://github.com/sarweshshah/o_ring/blob/master/images/Arduino%20Uno.jpg)!|[](https://github.com/sarweshshah/o_ring/blob/master/images/MPR121.JPG)
  
 ### Phase II: Interacting with MPR121 touch sensor
 Once we have tested our hardware with TTP223 capacitive touch sensor we wanted to explore a system with more touchpoints. Hence, MPR121 was used as they provide 12 touchpoints on a since pin in Arduino.
