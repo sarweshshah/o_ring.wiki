@@ -29,5 +29,9 @@ Refer to the wiring diagram below for circuit connections. The connection for ad
 ![Wire Connections](https://github.com/sarweshshah/o_ring/blob/master/images/Wire%20connections.png)
 
 ### Phase IV: Checking the I2C connections
-Once the wiring is complete, the [i2c_scanner.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/i2c_scanner/i2c_scanner.ino) code can be used to check if the data and clock connections are correctly performed. This, however, does not assure the live and ground wire connection. The [mpr121_i2c.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/mpr121_i2c/mpr121_i2c.ino) file shows the ones among 48 sensors that are touched by the user.
+Once the wiring is complete, the [i2c_scanner.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/i2c_scanner/i2c_scanner.ino) code can be used to check if the data and clock connections are correctly performed. This, however, does not assure the live and ground wire connection.
+
+![i2c_scanner Serial Monitor output](https://github.com/sarweshshah/o_ring/blob/master/images/i2c_scanner_monitor.png)
+
+The [mpr121_i2c.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/mpr121_i2c/mpr121_i2c.ino) file shows the ones among 48 sensors that are touched by the user.
 
