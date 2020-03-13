@@ -1,3 +1,5 @@
+
+
 # o_ring
  Arduino based code for implementing gesture-based interaction using capacitive touch sensors.
  O-Ring architecture consists of many phases and components that are described below.
@@ -30,8 +32,9 @@ Refer to the wiring diagram below for circuit connections. The connection for ad
 
 ### Phase IV: Checking the I2C connections
 Once the wiring is complete, the [i2c_scanner.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/i2c_scanner/i2c_scanner.ino) code can be used to check if the data and clock connections are correctly performed. This, however, does not assure the live and ground wire connection.
-
 ![i2c_scanner Serial Monitor output](https://github.com/sarweshshah/o_ring/blob/master/images/i2c_scanner_monitor.png)
 
-The [mpr121_i2c.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/mpr121_i2c/mpr121_i2c.ino) file shows the ones among 48 sensors that are touched by the user.
+The [mpr121_i2c.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/mpr121_i2c/mpr121_i2c.ino) file shows the ones among 48 sensors that are touched by the user. This is a consolidated test and required a 9V-2A adaptor to power the entire circuit without which the sensors might not respond.
 
+### Phase V: Lighting the Neopixel lights
+Once the 
