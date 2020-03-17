@@ -1,3 +1,5 @@
+
+
 ### Phase II: Interacting with MPR121 touch sensor
 Once we have tested our hardware with TTP223 capacitive touch sensor we wanted to explore a system with more touchpoints. Hence, MPR121 was used as they provide 12 touchpoints on a since pin in Arduino.
 Testing that with Arduino can be done using the example code in MPR library in the Arduino IDE.
