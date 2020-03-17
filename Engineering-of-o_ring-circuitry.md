@@ -1,14 +1,3 @@
-# o_ring
- Arduino based code for implementing gesture-based interaction using capacitive touch sensors.
- O-Ring architecture consists of many phases and components that are described below.
- 
- Components used in the system:
- 1. 4 x MPR121 Capacitive Touch Sensor
- 2. 1 x Arduino Uno
- 3. 4 x 5m single-core wires
-
-![Arduino Uno](https://github.com/sarweshshah/o_ring/blob/master/images/Arduino%20Uno.jpg) ![MPR121](https://github.com/sarweshshah/o_ring/blob/master/images/MPR121.JPG)
- 
 ### Phase II: Interacting with MPR121 touch sensor
 Once we have tested our hardware with TTP223 capacitive touch sensor we wanted to explore a system with more touchpoints. Hence, MPR121 was used as they provide 12 touchpoints on a since pin in Arduino.
 Testing that with Arduino can be done using the example code in MPR library in the Arduino IDE.
@@ -25,10 +14,6 @@ The default address of an MPR sensor is usually **0x5A** (though one must consul
 *NOTE*: Before attaching ADD pin to any of the other pins except **GND**, the connection between **ADD** and **GRN** pin has to be broken. Refer to the image below:
 
 ![](https://github.com/sarweshshah/o_ring/blob/master/images/ADD-GND%20wire%20break.jpg)
-
-Refer to the wiring diagram below for circuit connections. The connection for address change has been shorted (purple wires) in the image below, but a 10K3 ohms resistor is advised to make the connection.
-
-![Wire Connections](https://github.com/sarweshshah/o_ring/blob/master/images/Wire%20connections.png)
 
 ### Phase IV: Checking the I2C connections
 Once the wiring is complete, the [i2c_scanner.ino](https://github.com/sarweshshah/o_ring/blob/master/testing/mpr_121_multiple/i2c_scanner/i2c_scanner.ino) code can be used to check if the data and clock connections are correctly performed. This, however, does not assure the live and ground wire connection.
