@@ -5,6 +5,9 @@ Arduino Uno based code for implementing gesture-based interaction using capaciti
 2. 1 x Arduino Uno
 3. 4 x 5m single-core wires
 
+### Schema for V2.0 system:
+![Wire Connections](https://github.com/sarweshshah/o_ring/blob/master/images/Wire%20connections.png)
+
 ### Phase I: Interacting with MPR121 touch sensor
 Once we have tested our hardware with TTP223 capacitive touch sensor we wanted to explore a system with more touchpoints. Hence, MPR121 was used as they provide 12 touchpoints on a since pin in Arduino.
 Testing that with Arduino can be done using the example code in MPR library in the Arduino IDE.
